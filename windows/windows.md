@@ -101,10 +101,10 @@ wmic memorychip get banklabel, capacity, caption, devicelocator, partnumber
 # Windows 环境下生成项目结构树 tree:
 
 ```console
-<!-- 查看项目tree -->
+<!-- 查看项目 tree -->
 tree /F
 
-<!-- 保存tree到txt -->
+<!-- 保存 tree 到 txt -->
 tree /f > tree.txt
 ```
 
@@ -168,3 +168,7 @@ component 下有 usb 信息
 win+r: `mstsc`
 
 Computer: TailScale 的 ip 地址
+
+# win+r 打开回收站
+
+`shell:RecycleBinFolder`
