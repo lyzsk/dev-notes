@@ -6,17 +6,9 @@ https://github.com/alibaba/nacos
 
 cd `nacos/bin`
 
-开启:
+开启: `startup.cmd -m standalone`
 
-```cmd
-startup.cmd -m standalone
-```
-
-关闭:
-
-```cmd
-shutdown.cmd
-```
+关闭: `shutdown.cmd` 或者 `.\shutdown.cmd`
 
 配置示例:
 
