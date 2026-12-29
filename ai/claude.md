@@ -42,7 +42,7 @@
         "ANTHROPIC_MODEL": "kimi-k3.1-pro[1m]",
         "ANTHROPIC_DEFAULT_OPUS_MODEL": "kimi-k3.1-pro[1m]",
         "ANTHROPIC_DEFAULT_SONNET_MODEL": "kimi-k3[1m]",
-        "ANTHROPIC_DEFAULT_HAIKU_MODEL": "kimi-k3[1m]",
+        "ANTHROPIC_DEFAULT_HAIKU_MODEL": "kimi-k3.2-flash[1m]",
         "ANTHROPIC_DEFAULT_FABLE_MODEL": "kimi-k3.1-pro[1m]",
         "ENABLE_TOOL_SEARCH": "false",
         "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "1048576",

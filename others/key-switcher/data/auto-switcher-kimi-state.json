@@ -1,0 +1,82 @@
+{
+  "scan": {
+    "full_at": "2026-11-05 08:29:34",
+    "at": "2026-11-05 08:29:34",
+    "offsets": {
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\C--Users-Sichu-Huang\\1b176ce5-9e9c-4673-bd54-17321aefea75\\subagents\\agent-aa202b94f558d1603.jsonl": 1561634,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\C--Users-Sichu-Huang\\1b176ce5-9e9c-4673-bd54-17321aefea75\\subagents\\agent-ae080ed540394f0ed.jsonl": 1155932,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\C--Users-Sichu-Huang\\1b176ce5-9e9c-4673-bd54-17321aefea75.jsonl": 7065314,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\C--Users-Sichu-Huang\\704fc5d0-6b35-446f-be8c-128f6b186baf\\subagents\\agent-a4647088590e07d87.jsonl": 1726643,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\C--Users-Sichu-Huang\\704fc5d0-6b35-446f-be8c-128f6b186baf\\subagents\\agent-aef9612a8253089db.jsonl": 636889,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\C--Users-Sichu-Huang\\704fc5d0-6b35-446f-be8c-128f6b186baf.jsonl": 112423392,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\C--Users-Sichu-Huang\\84e692b8-ab42-4e14-9a8d-827f29d55965.jsonl": 7157018,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\C--Windows-system32\\13c778de-a075-47f9-b433-8e3f193f989f.jsonl": 188567,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\C--Windows-system32\\408399de-7fa4-4129-95d7-ecb8d0914847.jsonl": 39454190,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\C--Windows-system32\\55079b47-bd26-4b32-9fe3-60b6c5cd9944.jsonl": 5964667,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\C--Windows-system32\\85831e56-c54c-46f4-b2c1-5ef2eee40ac2.jsonl": 721303,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\C--Windows-system32\\b1cb0674-732a-4e93-ba9d-75591ceb7255.jsonl": 1195511,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\D--dev-shhxinyuan-20261026-demo-web\\16ef7c92-9f55-4f07-98ee-6344c93994f3.jsonl": 49580,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\D--dev-shhxinyuan-20261026-demo-web\\4a499306-a1bd-4628-ac3b-ac4396e60cb2.jsonl": 49127,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\D--dev-shhxinyuan-20261026-demo-web\\7ab21d34-5b74-414a-bcc6-5bdb6c61fcb2.jsonl": 39900,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\D--dev-shhxinyuan-20261026-demo-web\\ea6df8a0-80dd-4ee3-956c-6a12b24c1757.jsonl": 41974,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\D--dev-shhxinyuan-demo-web\\15d41d92-ffe1-42a4-a5f7-91f4fc6450e7.jsonl": 42455,
+      "C:\\Users\\Sichu Huang\\.claude\\projects\\D--dev-temp\\39ccc42d-1650-4b42-bfd7-cec96436d06f.jsonl": 11111
+    },
+    "seen": [
+      "179bd6b9-f732-47b7-beb6-534884f279f0"
+    ]
+  },
+  "last": {
+    "time": "2026-11-05 08:29:33",
+    "current": "deepseek",
+    "action": "keep",
+    "target": "",
+    "note": "订阅暂不可用，最早 11-11 09:49 再探测"
+  },
+  "keys": {
+    "kimi-code": {
+      "last_probe": {
+        "time": "2026-11-04 09:49:04",
+        "result": "7d",
+        "status": 429,
+        "msg": "{\"error\":{\"type\":\"rate_limit_error\",\"message\":\"You've reached your weekly (7-day) usage limit. Your quota will reset when the current 7-day window ends. To cont"
+      },
+      "last_ok_at": "2026-11-02 13:22:37",
+      "limit_7d": {
+        "hit_at": "2026-11-04 09:49:04",
+        "reset_at": "2026-11-11 09:49:04",
+        "source": "撞上限 + 7 天"
+      },
+      "next_probe_at": "2026-11-11 09:49:04"
+    },
+    "kimi-api": {
+      "last_probe": {
+        "time": "2026-11-04 09:49:40",
+        "result": "ok",
+        "status": 200,
+        "msg": ""
+      },
+      "last_ok_at": "2026-11-04 09:49:40"
+    },
+    "deepseek": {
+      "last_probe": {
+        "time": "2026-11-04 09:49:04",
+        "result": "ok",
+        "status": 200,
+        "msg": ""
+      },
+      "last_ok_at": "2026-11-04 09:49:04"
+    }
+  },
+  "events": [
+    {
+      "time": "2026-11-02 13:23:11",
+      "kind": "5h",
+      "text": "API Error: Request rejected (429) · You've reached your 5-hour usage limit. Your quota will reset when the current 5-hour window ends. To continue now, purchase"
+    }
+  ],
+  "parked": {
+    "from": "kimi-api",
+    "at": "2026-11-04 09:53:53"
+  }
+}
